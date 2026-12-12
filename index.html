@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Valvebook: valve exercising app for small water systems</title>
+<meta name="description" content="Valvebook is a valve exercising log for iPhone and iPad. Map every water valve, count the turns, note what you found, and keep a cycle on track with a yearly PDF report and CSV.">
+<meta name="theme-color" content="#F5F6F3" />
+<link rel="icon" href="icon.png" />
+<link rel="stylesheet" href="style.css" />
+<link rel="canonical" href="https://tajimaru1209.github.io/valvebook-site/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a simple app for a valve exercising program?", "acceptedAnswer": {"@type": "Answer", "text": "Valvebook is built for small water systems that exercise their distribution valves on a cycle. Put each valve on a map, count the turns when you exercise it, note what you found, and see which valves are due. It needs no GIS server or account."}}, {"@type": "Question", "name": "What does the Valvebook report show?", "acceptedAnswer": {"@type": "Answer", "text": "A PDF for one year: a map of every valve colored by whether it was exercised, how much of the cycle is done, the problems found, a chart by month, the full exercise log, the repair list and a method page with a signature line. CSV files have the valve list and the full log."}}, {"@type": "Question", "name": "Can I import my valves from a spreadsheet or GIS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Import a CSV with a valve ID, latitude and longitude. Size, type, turning direction, normal position and street are read too if the columns are there."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Valvebook: Valve Exercising", "description": "Valve exercising log for small water systems. Map every valve, count turns, track the cycle and send a yearly PDF report.", "operatingSystem": "iOS 17.0 or later", "applicationCategory": "Business", "url": "https://tajimaru1209.github.io/valvebook-site/", "inLanguage": ["en"], "author": {"@type": "Person", "name": "Hiroaki Tajima", "url": "https://tajimaru1209.github.io/"}, "offers": {"@type": "Offer", "price": "1.99", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="icon.png" alt="Valvebook app icon" />
+    <div>
+      <div class="eyebrow">Support &amp; Privacy</div>
+      <h1>Valvebook</h1>
+    </div>
+  </div>
+  <p class="lead">A valve exercising log for small water systems. Put every valve on a map, count the turns at the valve, note what you found, and always know which valves are due. Send a yearly report as a PDF and keep the log as CSV.</p>
+  <div class="badges">
+    <span>No account</span><span>No ads</span><span>Works without a GIS</span><span>Stays on your device</span><span>iPhone &amp; iPad</span>
+  </div>
+  <p class="jump"><a href="#contact">Contact</a> · <a href="#faq">FAQ</a> · <a href="#privacy">Privacy Policy</a></p>
+
+  <h2>How to Use</h2>
+  <ol class="steps">
+    <li><strong>Add your water system.</strong> Tap New Water System, give it a name and town, and pick the cycle: every valve every 1 to 5 years (2 years is common for small systems).</li>
+    <li><strong>Put your valves on the map.</strong> Tap Add Your Valves, then tap the map where each valve box is, or stand on the lid and tap At My Location. Enter the valve ID from your maps, its size, type, which way it opens and whether it is normally open or closed. Already have a list? Import a CSV instead.</li>
+    <li><strong>Exercise a valve.</strong> Open Map &amp; Exercise and tap a valve. The screen shows which way it opens and about how many turns to expect. Tap + Turn for each turn as you close it, then pick the result (full cycle, partial, wouldn&rsquo;t turn, couldn&rsquo;t find, no access), check anything you found, and confirm how you left it.</li>
+    <li><strong>Work the list.</strong> The system page shows how much of the cycle is done, which valves are due, and a repair list of valves with problems. The list sorts nearest first when location is on.</li>
+    <li><strong>Send the report.</strong> Tap Export and choose a year for the PDF report, or the valve list or exercise log as CSV.</li>
+  </ol>
+
+  <h2 id="questions">Questions people ask before downloading</h2>
+  <h3>Is there a simple app for a valve exercising program?</h3>
+  <p>Valvebook is built for small water systems that exercise their distribution valves on a cycle. Put each valve on a map, count the turns, note what you found, and see which valves are due. It needs no GIS server or account.</p>
+  <h3>What does the report show?</h3>
+  <p>A PDF for one year: a map of every valve colored by whether it was exercised, how much of the cycle is done, the problems found, a chart by month, the full exercise log, the repair list and a method page with a signature line.</p>
+  <h3>Can I import valves from a spreadsheet or GIS?</h3>
+  <p>Yes. Import a CSV with a valve ID, latitude and longitude. Size, type, turning direction, normal position and street are read too if those columns are there.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Found a bug, have a question, or want to suggest a feature? Email us. We usually reply within a few days.</p>
+  <div class="card">
+    <p class="label">Email</p>
+    <p class="value"><a href="mailto:tajimaru1209@gmail.com?subject=Valvebook%20Support">tajimaru1209@gmail.com</a></p>
+  </div>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq">
+    <p><strong>Where does the expected turn count come from?</strong><br />For gate valves the usual rule is three turns per inch of size, plus two (a 6&#8209;inch gate valve is about 20 turns). Type your own count for any valve and it is used instead. A count far from the expected number is flagged so you can note it.</p>
+    <p><strong>When is a valve due?</strong><br />When it has no full exercise within the cycle you set. Valves come due soon 60 days before. A valve whose last exercise found a problem stays on the repair list until a later exercise goes cleanly.</p>
+    <p><strong>What are the square markers?</strong><br />Valves that are normally closed, such as boundary valves between pressure zones. When you exercise one, the app checks that you left it closed, and warns you if you didn&rsquo;t.</p>
+    <p><strong>What columns does the CSV import read?</strong><br />Required: latitude and longitude. Also read: valve_id (or id, tag), size, type, opens (left/right), normal_position (open/closed), street and expected_turns. Rows without a location are skipped.</p>
+    <p><strong>Can two people use it?</strong><br />Each device keeps its own records. Share the CSV or the PDF to combine them. Each exercise records the operator name from Settings.</p>
+    <p><strong>Does it replace our record-keeping rules?</strong><br />No. Valvebook keeps a clear log, but check your state&rsquo;s requirements for what your system must keep and for how long.</p>
+    <p><strong>What happens if I delete the app?</strong><br />Your records are stored only on your device, so they are deleted with the app. Export the valve list, the log and the PDF regularly.</p>
+  </div>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: December 13, 2026</p>
+    <p>Valvebook does not collect, store or share any personal data. Everything you enter stays on your device.</p>
+    <h3>Location</h3>
+    <p>If you allow it, the app uses your location while it is open to show where you are on the map, place a valve where you are standing, and sort the list by distance. Your location is not stored, except as the position of a valve you choose to add, and it never leaves your device. The app works without location access.</p>
+    <h3>Camera and photos</h3>
+    <p>If you choose to add a photo to an exercise, the app uses the camera or the photo you pick. Photos are saved only inside the app on your device.</p>
+    <h3>Maps and address search</h3>
+    <p>To show maps, search addresses, look up street names and draw report maps, the app uses Apple&rsquo;s MapKit services. Apple handles those requests under its own privacy policy. We never receive them.</p>
+    <h3>Records and reports</h3>
+    <p>Valves, exercises, notes, photos and your name are saved only on your device. PDF and CSV files are created on your device and leave it only when you share them yourself.</p>
+    <h3>Analytics and ads</h3>
+    <p>The app contains no ads, no analytics and no tracking of any kind.</p>
+    <h3>Children</h3>
+    <p>The app does not knowingly collect any information from anyone, including children under 13.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+    <h3>Contact</h3>
+    <p>Questions about privacy: <a href="mailto:tajimaru1209@gmail.com">tajimaru1209@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Hiroaki Tajima. Valvebook is an independent app.</p>
+  </footer>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-size:14px"><a href="https://tajimaru1209.github.io/">More apps by this developer</a></p>
+</body>
+</html>
